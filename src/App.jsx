@@ -138,10 +138,7 @@ export default function App() {
       <main id="top" className="mx-auto max-w-[900px] px-5 sm:px-8 pt-12 sm:pt-16 pb-24">
         {/* Editorial Introduction */}
         <section className="max-w-[700px]">
-          <p className="text-[12.5px] font-medium uppercase tracking-[0.09em] text-[#b94a17]">
-            Shared Housing · Zero Brokerage
-          </p>
-          <h1 className="mt-3 text-[32px] sm:text-[42px] font-semibold tracking-[-0.03em] leading-[1.12] text-[#141312]">
+          <h1 className="text-[32px] sm:text-[42px] font-semibold tracking-[-0.03em] leading-[1.12] text-[#141312]">
             Find a room and flatmates you actually want to live with.
           </h1>
           <p className="mt-4 text-[16px] sm:text-[17px] leading-[1.65] text-[#45433e]">
@@ -244,14 +241,6 @@ export default function App() {
           </section>
         )}
       </main>
-
-      {/* Footer */}
-      <footer className="border-t border-[#ece8df] py-8">
-        <div className="mx-auto max-w-[900px] px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[13px] text-[#76726a]">
-          <span>Homigo · Direct flatmate matching in Bengaluru</span>
-          <span>Zero brokerage · Verified leases · Clean handoffs</span>
-        </div>
-      </footer>
 
       {/* Detail Modal for Cards & Rooms */}
       <EditorialModal
